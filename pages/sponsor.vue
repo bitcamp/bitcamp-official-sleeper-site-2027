@@ -24,7 +24,7 @@
             we’re excited to continue pushing boundaries and fostering the next
             generation of tech leaders. We can’t wait to host over
             <b>1,000</b> attendees at Bitcamp 2027 <b>in person</b> at the
-            University of Maryland tentatively from <b>April 9th to 11th</b>.
+            University of Maryland tentatively from <b>March 26th to 28th</b>.
           </p>
           <p>
             Bitcamp is a melting pot of creativity; a great place to connect
